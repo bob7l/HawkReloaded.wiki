@@ -5,7 +5,7 @@
 * **/he tool**	Toggles the searching tool
 * **/he search <parameters>**	Searches the HawkEye database
 * **/he page <page>**	Displays a page from your last search
-* **/he tpto <id>	**Teleport to the location of the data entry
+* **/he tpto <id>** Teleport to the location of the data entry
 * **/he here <radius> <player>**	Searches around you
 * **/he preview apply**	Apply the rollback preview
 * **/he preview cancel**	Cancel the rollback preview
