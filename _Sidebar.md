@@ -1,1 +1,1 @@
-test
+### [Commands](https://github.com/bob7l/HawkReloaded/wiki/Commands)
